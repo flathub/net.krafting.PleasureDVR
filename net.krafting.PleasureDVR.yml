@@ -30,6 +30,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/Krafting/pleasure-dvr-gtk
-        tag: 3.1.0
-        commit: 76732aab0fe734dabfb84af05c9127b84b67cc3d
+        tag: 3.1.1
+        commit: 21b59caafaa720c31f34606be4623b93c0c65d31
         x-checker-data: {type: git, tag-pattern: '^([\d.]+)$'}
